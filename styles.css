@@ -1,0 +1,102 @@
+body {
+  background: linear-gradient(135deg, #fbeee6 0%, #e0c3fc 100%);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff8f0;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 32px;
+}
+h1 {
+  text-align: center;
+  color: #b71c1c;
+  font-size: 2.5em;
+  margin-bottom: 24px;
+}
+.texto {
+  font-size: 1.2em;
+  margin-bottom: 32px;
+  line-height: 1.7;
+}
+.voladores-container {
+  position: relative;
+  width: 350px;
+  height: 350px;
+  margin: 0 auto 40px auto;
+}
+.poste {
+  position: absolute;
+  left: 50%;
+  top: 10px;
+  transform: translateX(-50%);
+  width: 18px;
+  height: 330px;
+  background: linear-gradient(180deg, #795548 0%, #d7ccc8 100%);
+  border-radius: 8px;
+  z-index: 1;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+.volador {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  background-size: cover;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+  z-index: 2;
+}
+.volador1 {
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/2/2e/Voladores_de_Papantla_1.jpg');
+  animation: girar 8s cubic-bezier(0.77,0,0.175,1) infinite;
+}
+.volador2 {
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/3/3e/Voladores_de_Papantla_2.jpg');
+  animation: girar 8s cubic-bezier(0.77,0,0.175,1) infinite;
+  animation-delay: 2s;
+}
+.volador3 {
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/6/6e/Voladores_de_Papantla_3.jpg');
+  animation: girar 8s cubic-bezier(0.77,0,0.175,1) infinite;
+  animation-delay: 4s;
+}
+.volador4 {
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/7/7e/Voladores_de_Papantla_4.jpg');
+  animation: girar 8s cubic-bezier(0.77,0,0.175,1) infinite;
+  animation-delay: 6s;
+}
+@keyframes girar {
+  0%   { left: 50%; top: 30px; transform: translate(-50%, 0) rotate(0deg); }
+  25%  { left: 90%; top: 90px; transform: translate(-50%, 0) rotate(90deg); }
+  50%  { left: 50%; top: 300px; transform: translate(-50%, 0) rotate(180deg); }
+  75%  { left: 10%; top: 90px; transform: translate(-50%, 0) rotate(270deg); }
+  100% { left: 50%; top: 30px; transform: translate(-50%, 0) rotate(360deg); }
+}
+.imagenes {
+  margin-top: 32px;
+}
+.imagenes h2 {
+  text-align: center;
+  color: #388e3c;
+  margin-bottom: 16px;
+}
+.fotos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px;
+}
+.fotos img {
+  width: 180px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #e0c3fc;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
